@@ -7,4 +7,4 @@ The system is anticipated to give employees an interactive and visible method to
 * Enables employees to indicate their availability 
 * Allows employees to reject job fulfillments
 * Provides workload planner
-* Allows IT admins to track add and management of staffs and managers
+* Allows IT admins to track, add and management of staffs and managers
