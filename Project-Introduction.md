@@ -1,1 +1,1 @@
-The main purpose of this group project is to create a web-based pharmacy shop application which enables the ease of work allocation and planning for 
+The main purpose of this group project is to create a web-based pharmacy shop application which enables the ease of work allocation and planning for employees.
