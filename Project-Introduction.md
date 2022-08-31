@@ -1,0 +1,1 @@
+This group project is about a web-based application for a pharmacy shop to enable for easier work allocation and planning.
